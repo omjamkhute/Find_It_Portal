@@ -1,0 +1,159 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #F1F5F9;
+    color: #263746;
+    line-height: 1.6;
+}
+
+
+
+h1 {
+    text-align: center;
+    color: white;
+    background: #173B57;
+    padding: 15px;
+    font-size: 23px;
+}
+
+
+#nameid {
+    text-align: center;
+    color: #173B57;
+    background: white;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 15px 15px;
+    margin: 15px auto;
+    width: fit-content;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border: 2px solid black;
+}
+.navbar {
+    background: #245675;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar li a {
+    display: block;
+    padding: 13px 22px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar li a:hover {
+    background: #3498DB;
+}
+
+
+
+.lost-table {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.lost-table th {
+    background: #173B57;
+    color: white;
+    padding: 12px 10px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.lost-table td {
+    padding: 10px;
+    font-size: 13px;
+    text-align: center;
+    border-bottom: 1px solid #D5E0E8;
+}
+
+.lost-table tbody tr:nth-child(even) {
+    background: #EAF2F8;
+}
+
+.lost-table tbody tr:hover {
+    background: #DCECF7;
+}
+
+
+
+.lost-table img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #D5E0E8;
+}
+
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+}
+
+.footer {
+    background: #173B57;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+
+
+@media (max-width: 768px) {
+    .lost-table {
+        width: 96%;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    h1 {
+        font-size: 19px;
+    }
+
+    .navbar li a {
+        padding: 10px 13px;
+    }
+}
+
+.fa-solid {
+
+}

@@ -1,0 +1,133 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Dec 10, 2026, 7:28:06 PM
+    Author     : Asus
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #F1F5F9;
+    color: #263746;
+}
+h1 {
+    text-align: center;
+    color: white;
+    background: #173B57;
+    padding: 20px;
+    font-size: 27px;
+}
+
+
+ul {
+    list-style: none;
+    background: #245675;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+ul li a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: white;
+}
+
+ul li a:hover {
+    background: #3498DB;
+}
+
+p {
+    text-align: center;
+    margin: 15px;
+    font-size: 15px;
+}
+
+h2 {
+    text-align: center;
+    color: #173B57;
+    margin-top: 25px;
+}
+
+form {
+    width: 90%;
+    max-width: 550px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    color: #173B57;
+    font-size: 21px;
+    padding: 15px;
+}
+
+td {
+    padding: 10px;
+    font-size: 14px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #3498DB;
+    box-shadow: 0 0 5px rgba(52,152,219,0.3);
+}
+
+textarea {
+    resize: vertical;
+}
+
+#button {
+    background: #245675;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#button:hover {
+    background: #3498DB;
+}
+
+.footer {
+    background: #173B57;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+.footer p {
+    margin: 0;
+}
+ 

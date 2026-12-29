@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Contact-Us</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/contact.css">
+        <script src="https://kit.fontawesome.com/e0f049f026.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+
+        <h1>FindIt – Lost and Found Management Portal</h1>
+
+        <h1>Contact Us</h1>
+        <ul>
+            <li><a href="HomePage.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="userReg.html">Register</a></li>
+         
+           
+         
+            <li><a href="aboutus.html">About Us</a></li>
+             
+
+        </ul>
+        <p>Have any questions or need help? Feel free to contact us.</p>
+
+        <h2>Get In Touch</h2>
+
+        <p><strong>Email:</strong> ojintern@gmail.com</p>
+        <p><strong>Phone:</strong> +91 9921517219</p>
+        <p><strong>Location:</strong> Amravati, India</p>
+
+        <form action="contactServlet" method="POST">
+            <table border="0">
+                <thead>
+                    <tr>
+                        <th colspan="2" align="center">User Support</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Username :</td>
+                        <td><input type="text" name="username" value="" /></td>
+                    </tr>
+                    <tr>
+                        <td>Email :</td>
+                        <td><input type="email" name="email" value="" /></td>
+                    </tr>
+                    <tr>
+                        <td>Mobile No :</td>
+                        <td><input type="text" name="mobileno" value="" /></td>
+                    </tr>
+                    <tr>
+                        <td>Query :</td>
+                        <td><textarea name="query" rows="4" cols="20">
+                            </textarea></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" align="center">
+                            <input id="button" type="submit" value="Send">
+
+
+
+
+                    </tr>
+                </tbody>
+            </table>
+        </form>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <p><strong>Developed By :</strong> JK Intern Om U Jamkhute</p>
+
+            </div>
+        </footer>
+    </body>
+</html>

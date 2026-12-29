@@ -1,0 +1,195 @@
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Global Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #F1F5F9;
+    color: #263746;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background: #173B57;
+    padding: 22px 10px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    font-size: 27px;
+    font-weight: 600;
+}
+
+/* Navigation Bar */
+.navbar {
+    list-style: none;
+    background: #245675;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navbar li a {
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar li a:hover,
+.navbar li a.active {
+    background: #3498DB;
+}
+
+/* Registration Container */
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+}
+
+/* Registration Form */
+form {
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+}
+
+/* Form Heading */
+form h2 {
+    text-align: center;
+    color: #173B57;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #718096;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* Form Fields */
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    color: #173B57;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #3498DB;
+    box-shadow: 0 0 5px rgba(52,152,219,0.3);
+}
+
+/* Register Button */
+#button {
+    width: 100%;
+    padding: 13px;
+    background: #245675;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#button:hover {
+    background: #3498DB;
+}
+
+
+.login-link {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 20px;
+    color: #64748B;
+}
+
+.login-link a {
+    color: #245675;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-link a:hover {
+    color: #3498DB;
+    text-decoration: underline;
+}
+
+
+.footer {
+    background: #173B57;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    width: 100%;
+    margin-top: auto;
+}
+
+.footer p {
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    .navbar li a {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    form {
+        padding: 25px 20px;
+    }
+
+    form h2 {
+        font-size: 21px;
+    }
+}

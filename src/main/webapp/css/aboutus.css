@@ -1,0 +1,89 @@
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #F1F5F9;
+    color: #263746;
+    line-height: 1.7;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    background: #173B57;
+    padding: 20px;
+    font-size: 27px;
+}
+
+.navbar {
+    background: #245675;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar li a {
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar li a:hover {
+    background: #3498DB;
+}
+
+p {
+    max-width: 950px;
+    margin: 25px auto;
+    padding: 0 20px;
+    font-size: 16px;
+}
+
+body > p:nth-of-type(2) {
+    color: #173B57;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.features {
+    background: white;
+    max-width: 900px;
+    margin: 20px auto 40px;
+    padding: 25px 45px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.features li {
+    padding: 9px;
+    font-size: 15px;
+}
+
+.features li::marker {
+    color: #3498DB;
+}
+
+.footer {
+    background: #173B57;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}

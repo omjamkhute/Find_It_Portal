@@ -1,0 +1,177 @@
+/* ===== FindIt - Lost Items page ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* ---------- 1. Colors (change a color here and it changes everywhere) ---------- */
+:root {
+    --navy: #173B57;
+    --blue-dark: #245675;
+    --blue: #3498DB;
+    --bg: #F1F5F9;
+    --text: #263746;
+    --gray: #6A7C8C;
+    --white: #ffffff;
+}
+
+/* ---------- 2. Basic page settings ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* ---------- 3. Title bar and menu ---------- */
+h1 {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 30px;
+}
+
+.nav-links {
+    list-style: none;
+    background: var(--blue-dark);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    display: block;
+    color: var(--white);
+    text-decoration: none;
+    padding: 16px 25px;
+}
+
+.nav-links a:hover {
+    background: var(--blue);
+}
+
+/* ---------- 4. Main area ---------- */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 24px;
+}
+
+.toolbar {
+    margin-bottom: 24px;
+}
+
+.toolbar h2 {
+    color: var(--navy);
+}
+
+.count {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* ---------- 5. Grid: puts the cards in rows ---------- */
+.item-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+/* ---------- 6. One card ---------- */
+.item-card {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.item-card:hover {
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* Photo area (square) */
+.item-media {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    background: #E3EAF1;
+}
+
+.item-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Small "ID #1" badge on top of the photo */
+.item-id {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--blue);
+    color: var(--white);
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+/* ---------- 7. Text inside the card ---------- */
+.item-body {
+    padding: 16px 18px;
+}
+
+.item-name {
+    color: var(--navy);
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.item-meta {
+    font-size: 14px;
+    color: var(--gray);
+    margin-top: 6px;
+}
+
+/* ---------- 8. Location (left) + Send Msg button (right) ---------- */
+.item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-msg {
+    background: var(--blue);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 12px;
+    padding: 6px 12px;
+    border-radius: 999px;
+}
+
+.btn-msg:hover {
+    background: var(--blue-dark);
+}
+
+/* ---------- 9. Footer ---------- */
+.footer {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 18px;
+    margin-top: 25px;
+}
+
+/* ---------- 10. Phone screens: 2 cards per row ---------- */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 22px;
+    }
+    .item-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}

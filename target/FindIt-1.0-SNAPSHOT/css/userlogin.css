@@ -1,0 +1,164 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Dec 4, 2026, 3:49:37 PM
+    Author     : Asus
+*/
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #F1F5F9;
+    color: #263746;
+    line-height: 1.7;
+}
+
+/* Headings */
+
+h1 {
+    text-align: center;
+    color: white;
+    background: #173B57;
+    padding: 15px;
+    font-size: 23px;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    background: #245675;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar li a {
+    display: block;
+    padding: 13px 22px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar li a:hover {
+    background: #3498DB;
+}
+
+/* Profile Card */
+
+.profile {
+    background: white;
+    max-width: 700px;
+    margin: 35px auto;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.profile h2 {
+    text-align: center;
+    color: #173B57;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+/* User Details */
+
+.user-details {
+    background: #F1F5F9;
+    padding: 18px 25px;
+    border-radius: 8px;
+}
+
+.user-details p {
+    padding: 10px;
+    font-size: 14px;
+    border-bottom: 1px solid #D5E0E8;
+}
+
+.user-details p:last-child {
+    border-bottom: none;
+}
+
+.user-details strong {
+    color: #173B57;
+}
+
+/* Buttons */
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    background: #245675;
+    color: white;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #3498DB;
+}
+
+/* Footer */
+
+.footer {
+    background: #173B57;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 19px;
+        padding: 15px;
+    }
+
+    .navbar li a {
+        padding: 10px 13px;
+    }
+
+    .profile {
+        margin: 25px 15px;
+        padding: 22px 18px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .btn {
+        text-align: center;
+    }
+}
